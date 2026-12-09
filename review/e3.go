@@ -16,7 +16,7 @@ func w(ch1 chan int, ch2 chan int) {
 func main() {
 	value = 5
 
-	ch1 := make(chan int,1)
+	ch1 := make(chan int,3)
 	ch2 := make(chan int)
 	for range 3 {
 		go w(ch1, ch2)
